@@ -566,3 +566,11 @@ details[open] > summary .idea-more svg { transform: rotate(180deg); }
 @media (max-width: 760px) { .takeaways { padding-left: 0; } }
 
 .stack + .callout.tip { margin-top: 22px; }
+
+/* Automation examples: two blocks, each with a title and a one-line purpose */
+.ex-block + .ex-block { margin-top: 30px; padding-top: 26px; border-top: 1px solid var(--hairline); }
+.ex-title { margin: 0 0 2px; font-weight: 650; color: var(--text); }
+.ex-why { margin: 0 0 16px; color: var(--muted); font-size: 0.95rem; }
+.flowline .tags-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 8px; }
+.flowline .tags-row .tag { margin-top: 0; }
+@media (max-width: 760px) { .flowline .tags-row { justify-content: flex-start; } }
